@@ -1,2 +1,8 @@
-# shubhant-store
-Shubhant Store — our e-commerce product: full online store with connected admin dashboard, by Shubhant Labs.
+# Shubhant Store 🛒
+
+Our e-commerce product — a full online store with categories, real product photos, search, cart, checkout and a connected admin dashboard.
+
+- **Live store:** https://shubhantlabs.github.io/shop/
+- **Admin dashboard:** https://shubhantlabs.github.io/shop/admin/
+
+Built by **Shubhant Labs** — we build professional websites for businesses and brands. Want this store for your brand? [Talk to us](https://shubhantlabs.github.io/#contact)
